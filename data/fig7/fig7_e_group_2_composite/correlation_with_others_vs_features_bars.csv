@@ -1,0 +1,5 @@
+Features,bar width,bar bottom,Correlation with others,name
+1,0.62,0,0.82035953,Box: response size
+2,0.62,0,0.80939477,Box: time near stimulus
+3,0.62,0,0.80783546,Face: time near stimulus
+4,0.62,0,0.80358701,Face: response size

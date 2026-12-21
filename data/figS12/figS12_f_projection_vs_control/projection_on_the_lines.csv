@@ -1,0 +1,7 @@
+line,x,Projection on the group response,colour,category
+1,-0.5,0,#e0e0e0,Held-out control
+1,1.5,0,#e0e0e0,Tablet
+2,-0.28,-0.0010491926,#000000,Held-out control
+2,-0.28,0.00057215848,#000000,Held-out control
+3,1.28,0.015681683,#000000,Tablet
+3,1.28,0.045220583,#000000,Tablet
